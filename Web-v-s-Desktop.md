@@ -1,13 +1,23 @@
 ## Comparison of Web and Desktop development
 
 ### Web
-| Aspect | Pros  | Cons  |
-|-----|---|---|
-| Future proofing    | It can be foreseen that the browser will be with us for a long time. Strong effort by browser vendors to improve speed and features  | You need to keep current with all the changes  |
-| Multi-platform    | No platform or OS-specific concerns, One deployment to linux should suffice | Cross-browser support is a concern though we have a limited environment and tools to hide the differences |
-| Device support    | Can support tablets/mobile/etc  |  |
-| Security    | More or less established security patterns  | Web servers get probed all the time for flaws, need to consider security at all times.  |
-| UI | Many choices for UI toolkits to produce useful html/css. Lot of available documentation/blogs/etc | It could be difficult for non web developers to take, especially aspects like css or dom tree manipulation. It is an evolving landscape |
-| Front end Programming | Tons of UI frameworks, libraries supporting UI widgets, and lots of documentation and examples | Javascript has many flaws and debugging can be difficult. This is mitigated by our use of scala.js |
-| Backend Programming | Not very different form what's required for desktop apps |  |
-| Deployment | No need to build for different platforms | Testing for multiple browsers required |
+
+Pros:
+* **Future**: It can be foreseen that the browser will be with us for a long time. Strong effort by browser vendors to improve speed and features
+* **Platform agnostic?**: There is no need to worry about OS-specific deployments, though browser-specific aspects must be considered
+* **Device support**: With some extra effort we can get usable applications on tablets/smartphones/etc
+* **Deployment**: We only need to support a single deployment style, namely a Linux64 server
+* **Programming paradigms**: This is a large topic but I'd consider that programming is somewhat simplified by the existence of standards, like css, html, http that defines a framework for your work. At the same time is a large body of standards, so it takes some time to get familiar with. The ecosystem is evolving, thus there is some effort on keeping up with developments
+* **Library support**: Thousands of browser libraries to do just about anything you may need (This is a pro and con)
+* **General support**: 
+
+Cons:
+* **Security**: While desktop apps do care about security, for web apps is a bigger topic since there are many threat vectors probing servers all the time. It must be considered carefully
+* **Cross-browser issues**: It is expected some effort to build cross-browser applications though this is being reduced by modern libraries
+* **Library support**: Thousands of browser libraries to do just about anything you may need (This is a pro and con)
+* **Programming paradigms**: Some parts of the web stack maybe difficult to grapple, e.g. css
+
+### Desktop
+Pros:
+
+Cons:
