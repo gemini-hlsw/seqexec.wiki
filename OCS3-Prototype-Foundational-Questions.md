@@ -24,9 +24,10 @@
 
 - What is essential?
   - Editing programs and observations
-  - Target/Ephemeris Lookip
+  - Target/Ephemeris Lookup
   - Selecting guidestars (manual and automatic)
   - Consistency Checking
+  - Planned time estimation / Time accounting?
 - Catalog/OT Browser?
 
 ### SPDB Feature Questions
