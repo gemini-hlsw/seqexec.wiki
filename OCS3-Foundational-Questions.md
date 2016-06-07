@@ -1,4 +1,4 @@
-## Scope Questions
+### Scope Questions
 
 - What are we replacing?
   - spdb
@@ -19,7 +19,7 @@
   - sequences
   - datasets
 
-## OT Feature Questions
+### OT Feature Questions
 
 - What is essential?
   - Editing programs and observations
@@ -28,13 +28,13 @@
   - Consistency Checking
 - Catalog/OT Browser?
 
-## SPDB Feature Questions
+### SPDB Feature Questions
 
 - What is essential?
   - Reporting
   - TCC/Seqexec Integration
 
-## Technical Questions
+### Technical Questions
 
 - Can a relational model represent what we need in a reasonable way?
 - Can it perform well?
@@ -43,7 +43,7 @@
 - How do we monitor performance and resource usage?
 - How do we do logging?
 
-# Architectural Questions
+### Architectural Questions
 
 - How does information flow between server and client?
 - How do we handle concurrency and contention?
