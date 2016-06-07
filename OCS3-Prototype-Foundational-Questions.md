@@ -16,6 +16,7 @@
   - programs
   - target environments
   - observations
+  - constraints (conditions, timing, scheduling, grouping)
   - sequences
   - datasets
 
