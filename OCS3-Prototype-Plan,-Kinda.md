@@ -1,3 +1,8 @@
+
+
+*Ok the idea is to do this in two steps, so we can push off the UI work until we have Carlos, and to leverage the lessons he's learning right now working on Seqexec.*
+
+
 ## Stage 1
 
 The idea here is to build out
@@ -16,10 +21,15 @@ The idea here is to build out
   - NIRI
 - command-line interface for operations on the above
 
-So we would like to do this in the absence of a UI, until we can get Carlos for Stage 2.
-
 ## Stage 2
 
-The idea here is to build out a web-based UI, leveraging knowledge currently being accumulated on the Seqexec project.
+The idea here is to build out
+- more model features (TBD)
+- background processes (AGS, model checking, staff/user notifications)
+- staging/deployment/monitoring/failover
+- a web-based UI supporting
+  - basic program/observation/target/sequence editing
+  - TPE with AGS
+
 
 
