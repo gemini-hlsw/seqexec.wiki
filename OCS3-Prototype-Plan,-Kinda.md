@@ -14,16 +14,9 @@ The idea here is to build out
   - GMOS
   - GHOST
   - NIRI
-
-
+- command-line interface for operations on the above
 
 So we would like to do this in the absence of a UI, until we can get Carlos for Stage 2.
-
-Deliverable would be
-- clean, documented model and server ready for elaboration into production
-- deployment/management strategy
-- `curl`-based interface for supported operations
-- clear plan for implementing remaining operations
 
 ## Stage 2
 
