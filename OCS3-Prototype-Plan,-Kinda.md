@@ -1,6 +1,6 @@
 
 
-*Ok the idea is to do this in two steps, so we can push off the UI work until we have Carlos, and to leverage the lessons he's learning right now working on Seqexec.*
+*Ok the idea is to do this in two steps, so we can push off the UI work until we have Carlos, and to leverage the lessons he's learning right now working on Seqexec. We are confident we can get something approaching Stage 1 done by the end of the year if we work on it mostly full-time.*
 
 
 ## Stage 1
