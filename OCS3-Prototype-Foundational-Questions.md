@@ -51,3 +51,4 @@
 - How do we handle concurrency and contention?
 - How do we ensure that the client's view is consistent with reality?
 - How do we implement the TPE  in Javascript?
+- How do we manage authentication and authorization?
