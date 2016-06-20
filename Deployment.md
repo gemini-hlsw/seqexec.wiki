@@ -124,5 +124,5 @@ TODO
 
 ## TODO
 
-[ ] Specify configurations
-[ ] Support RPMs
+- [ ] Specify configurations
+- [ ] Support RPMs
