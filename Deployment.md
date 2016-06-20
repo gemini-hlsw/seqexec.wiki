@@ -1,18 +1,17 @@
 # Deployment
 
-This document describes how to build and deploy distributions of applications. Thus far the only application available is the seqexec so the examples are based on that particular case
-
-## Applications
-
-It is understood for an application a set of libraries deployed as a unit with a specific configuration and that can be deployed independently on another machine. We want to be able to run an application locally for testing/development and have the ability to produce distribution that can be installed.
-
-In those cases we also want to include a suitable JRE and a specific configuration.
-
-The applications are packaged using the [sbt-native-packager](http://www.scala-sbt.org/sbt-native-packager/index.html) plugin appropriately customized for our case
+This document describes how to build and deploy distributions of applications in ocs3.
 
 **Note:** All the samples in this doc refer to the seqexec but this can be replaced by any other application
 
-Note that all the application deployments will contain the same file structure but with changes for the different distributions
+
+## Applications
+
+It is understood as an application, a set of libraries deployed as a unit with a specific configuration and launchers, that can be deployed independently. We should be able to run an application locally for testing/development and have the ability to produce distributions that can be installed.
+
+In those cases we also want to include a suitable JRE and a specific configuration.
+
+The applications are packaged using the [sbt-native-packager](http://www.scala-sbt.org/sbt-native-packager/index.html) plugin appropriately customized for our case. All the application deployments will contain the same file structure with changes for the different distributions
 
 ```
 <approot>
@@ -41,7 +40,7 @@ seqexec_server_production_l64 // production on linux 64
 We can have more applications for example containing different configuration for different developers
 
 ## Development versions
-For development versions we can produce a local `staged` version that can be executed locally or a tar ball containing the code, configuration and launchers
+For development versions we can produce a local `staged` version that can be executed locally or a tar ball containing the code, configuration and launchers.
 
 ### Stage
 
@@ -125,6 +124,5 @@ TODO
 
 ## TODO
 
-[] Specify configurations
-
-[] Support RPMs
+[ ] Specify configurations
+[ ] Support RPMs
