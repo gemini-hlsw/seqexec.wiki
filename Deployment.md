@@ -33,8 +33,8 @@ Applications are defined as regular projects on sbt. These applications define t
 
 ```
 seqexec_server // for development
-seqexec_server_test_l64 // for testing on linux 64
-seqexec_server_production_l64 // production on linux 64
+seqexec_server_gs_test // for testing on GS
+seqexec_server_gn_test // for testing on GN
 ```
 
 We can have more applications for example containing different configuration for different developers
