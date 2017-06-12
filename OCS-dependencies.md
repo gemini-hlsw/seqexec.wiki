@@ -1,0 +1,24 @@
+These are dependencies that need to be published when upgrading the OCS version.
+
+- edu-gemini-epics-acm
+- edu-gemini-model-p1
+- edu-gemini-model-p1-pdf
+- edu-gemini-pot
+- edu-gemini-seqexec-odb
+- edu-gemini-shared-skyobject
+- edu-gemini-shared-util
+- edu-gemini-spmodel-core
+- edu-gemini-spmodel-pio
+- edu-gemini-util-javax-mail
+- edu-gemini-util-osgi
+- edu-gemini-util-pdf
+- edu-gemini-util-security
+- edu-gemini-util-skycalc
+- edu-gemini-util-ssl
+- edu-gemini-util-trpc
+- edu-gemini-wdba-session-client
+- edu-gemini-wdba-shared
+- edu-gemini-wdba-xmlrpc-api
+- jsky-coords
+- jsky-util
+- jsky-util-gui
