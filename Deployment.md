@@ -118,11 +118,28 @@ The resulting tar ball can be placed on a target host and executed as a daemon, 
 nohup <app>/bin/seqexec-server &
 ```
 
-## Production versions
+## Build server
 
-TODO
+ocs3 is available to be built on the build server. The instructions are fairly simple
 
-## TODO
+* Login to the build machine
+```
+ssh software@sbfosxdev-mp1
+cd dev/ocs3
+```
 
-- [ ] Specify configurations
-- [ ] Support RPMs
+* Bring the latest changes
+
+```
+git pull central develop
+```
+
+* Build the correct configuration, e.g.
+
+```
+sbt seqexec-server-gs/universal:packageZipTarball
+```
+
+* Copy the tarball to the correct host
+
+
