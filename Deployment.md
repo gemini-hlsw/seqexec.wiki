@@ -135,10 +135,14 @@ git fetch central
 git pull central develop
 ```
 
-* Build the correct configuration, e.g.
-
+* Build the correct configuration.
+For Gemini South:
 ```
-sbt seqexec-server-gs/universal:packageZipTarball
+sbt seqexec_server_gs/universal:packageZipTarball
+```
+For Gemini North:
+```
+sbt seqexec_server_gn/universal:packageZipTarball
 ```
 
 * Copy the tarball to the correct host
