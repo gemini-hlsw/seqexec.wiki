@@ -9,4 +9,4 @@ artillery run wsstress.yml
 
 On the scenario above 100 simultaneous WebSocket clients are raised while at the same time a client is setup to run an observation. No issues were found on the code and CPU usage remained relatively low
 
-An exception was found on the http4s code and it was reported upstream
+An exception was found on the http4s code and it was reported upstream to http4s at https://github.com/http4s/blaze/issues/80
