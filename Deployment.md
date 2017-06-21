@@ -136,6 +136,7 @@ git pull central develop
 ```
 
 * Build the correct configuration.
+
 For Gemini South:
 ```
 sbt seqexec_server_gs/universal:packageZipTarball
