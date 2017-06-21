@@ -131,6 +131,7 @@ cd dev/ocs3
 * Bring the latest changes
 
 ```
+git fetch central
 git pull central develop
 ```
 
@@ -141,5 +142,3 @@ sbt seqexec-server-gs/universal:packageZipTarball
 ```
 
 * Copy the tarball to the correct host
-
-
