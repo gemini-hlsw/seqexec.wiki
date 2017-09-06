@@ -146,4 +146,13 @@ For Gemini North:
 sbt seqexec_server_gn/universal:packageZipTarball
 ```
 
-* Copy the tarball to the correct host
+* Copy the tarball to the correct host.
+
+For Gemini South:
+```
+scp app/seqexec-server-gs/target/universal/seqexec_server_gs-<version>.tgz  software@seqexec.cl.gemini.edu:
+```
+For Gemini North:
+```
+scp app/seqexec-server-gn/target/universal/seqexec_server_gn-<version>.tgz  software@seqexec.hi.gemini.edu:
+```
