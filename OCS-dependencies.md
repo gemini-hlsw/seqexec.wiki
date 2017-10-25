@@ -1,6 +1,5 @@
 These are dependencies that need to be published when upgrading the OCS version.
 
-- edu-gemini-epics-acm
 - edu-gemini-model-p1
 - edu-gemini-model-p1-pdf
 - edu-gemini-pot
