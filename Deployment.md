@@ -134,6 +134,13 @@ cd dev/ocs3
 git fetch central
 git pull central develop
 ```
+* Checkout the right tag
+
+If building a specific release:
+
+```
+git checkout tags/v<version>
+```
 
 * Build the correct configuration.
 
@@ -155,4 +162,12 @@ scp app/seqexec-server-gs/target/universal/seqexec_server_gs-<version>.tgz  soft
 For Gemini North:
 ```
 scp app/seqexec-server-gn/target/universal/seqexec_server_gn-<version>.tgz  software@seqexec.hi.gemini.edu:
+```
+For Gemini South Test:
+```
+scp app/seqexec-server-gs-test/target/universal/seqexec_server_gs_test-<version>.tgz  software@seqexec-test.cl.gemini.edu:
+```
+For Gemini North:
+```
+scp app/seqexec-server-gn-test/target/universal/seqexec_server_gn_test-<version>.tgz  software@seqexec-test.hi.gemini.edu:
 ```
