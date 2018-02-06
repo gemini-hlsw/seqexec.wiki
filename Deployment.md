@@ -179,8 +179,8 @@ Usage: buildSeqexec.sh version [-t] [-b] [-d]
 ```
 The script accept the following options:
 
-⋅⋅⋅-t Include the test packages (excluded by default)
+   -t Include the test packages (excluded by default)
 
-⋅⋅⋅-b Skip the build process
+   -b Skip the build process
 
-⋅⋅⋅-d Skip the unpacking in the target machines
+   -d Skip the unpacking in the target machines
