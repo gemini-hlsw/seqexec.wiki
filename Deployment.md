@@ -178,6 +178,9 @@ There is a script available in the build machine that automatizes the building a
 Usage: buildSeqexec.sh version [-t] [-b] [-d]
 ```
 The script accept the following options:
-  -t Include the test packages (excluded by default)
-  -b Skip the build process
-  -d Skip the unpacking in the target machines
+
+⋅⋅⋅-t Include the test packages (excluded by default)
+
+⋅⋅⋅-b Skip the build process
+
+⋅⋅⋅-d Skip the unpacking in the target machines
