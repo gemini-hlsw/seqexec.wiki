@@ -171,3 +171,13 @@ For Gemini North:
 ```
 scp app/seqexec-server-gn-test/target/universal/seqexec_server_gn_test-<version>.tgz  software@seqexec-test.hi.gemini.edu:
 ```
+
+### Automatized build and deployment
+There is a script available in the build machine that automatizes the building and deployment of Seqexec, called `buildSeqexec.sh`. The script accepts a version number, and takes care of updating the working directory, checking out the right tag, building the packages, copying the packages in the target machines, unpacking the packages in the target machines, and updating the simlink to the unpackaged folder.
+```
+Usage: buildSeqexec.sh version [-t] [-b] [-d]
+```
+The script accept the following options:
+  -t Include the test packages (excluded by default)
+  -b Skip the build process
+  -d Skip the unpacking in the target machines
