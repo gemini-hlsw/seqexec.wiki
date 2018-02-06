@@ -182,3 +182,5 @@ The script accept the following options:
 &nbsp;&nbsp;&nbsp;-t: Include the test packages (excluded by default)  
 &nbsp;&nbsp;&nbsp;-b: Skip the build process  
 &nbsp;&nbsp;&nbsp;-d: Skip the unpacking in the target machines
+
+Please be aware that, in its current state, the script does not handle errors very well.
