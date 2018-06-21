@@ -1,0 +1,1 @@
+The package that deals with EPICS connections in Seqexec is `edu.gemini.epics.acm`. This package uses `epics-service`, provided by `giapi`. The actual EPICS protocol is implemented in CAJ (Channel Access for Java), which is used by `epics-service`
