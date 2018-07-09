@@ -146,30 +146,30 @@ git checkout tags/v<version>
 
 For Gemini South:
 ```
-sbt seqexec_server_gs/universal:packageZipTarball
+sbt app_seqexec_server_gs/universal:packageZipTarball
 ```
 For Gemini North:
 ```
-sbt seqexec_server_gn/universal:packageZipTarball
+sbt app_seqexec_server_gn/universal:packageZipTarball
 ```
 
 * Copy the tarball to the correct host.
 
 For Gemini South:
 ```
-scp app/seqexec-server-gs/target/universal/seqexec_server_gs-<version>.tgz  software@seqexec.cl.gemini.edu:
+scp app/seqexec-server-gs/target/universal/app_seqexec_server_gs-<version>.tgz  software@seqexec.cl.gemini.edu:
 ```
 For Gemini North:
 ```
-scp app/seqexec-server-gn/target/universal/seqexec_server_gn-<version>.tgz  software@seqexec.hi.gemini.edu:
+scp app/seqexec-server-gn/target/universal/app_seqexec_server_gn-<version>.tgz  software@seqexec.hi.gemini.edu:
 ```
 For Gemini South Test:
 ```
-scp app/seqexec-server-gs-test/target/universal/seqexec_server_gs_test-<version>.tgz  software@seqexec-test.cl.gemini.edu:
+scp app/seqexec-server-gs-test/target/universal/app_seqexec_server_gs_test-<version>.tgz  software@seqexec-test.cl.gemini.edu:
 ```
 For Gemini North:
 ```
-scp app/seqexec-server-gn-test/target/universal/seqexec_server_gn_test-<version>.tgz  software@seqexec-test.hi.gemini.edu:
+scp app/seqexec-server-gn-test/target/universal/app_seqexec_server_gn_test-<version>.tgz  software@seqexec-test.hi.gemini.edu:
 ```
 
 ### Automatized build and deployment
