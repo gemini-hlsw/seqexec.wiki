@@ -32,3 +32,11 @@ Now, one issue is that since we're running on our own hardware, inside the firew
 ## Build Pipeline
 
 The BuildKite Pipeline for OCS3 is trivial. It simply runs `build/buildkite-build.sh`, which you can run locally if you wish, if you have Docker, node, yarn, and sbt.
+
+## Miscellania
+
+If buildkite-agent gets hung for some reason you can restart it with
+
+```
+sudo systemctl restart buildkite-agent
+```
