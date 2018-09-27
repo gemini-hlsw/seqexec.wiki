@@ -23,7 +23,7 @@ Builds are *coordinated* by [BuildKite](https://buildkite.com/). If you wish to 
 
 The workflow is as follows:
 
-* The is a Web Hook in the `gemini-hlsw/ocs3` repository that notifies BuildKite whenever anyone pushes a branch or opens a PR. In response BuildKite will assign a build to the next available agent. *Right now we have only one build machine and thus one agent, but in the future we could have many. This would allow us to do many builds in parallel.*
+* There is a Web Hook in the `gemini-hlsw/ocs3` repository that notifies BuildKite whenever anyone pushes a branch or opens a PR. In response BuildKite will assign a build to the next available agent. *Right now we have only one build machine and thus one agent, but in the future we could have many. This would allow us to do many builds in parallel.*
 * The agent running on the build server periodically polls for work, so we don't need to open a port. When it receives a job it checks out the repo and executes the "pipeline" we have defined on BuildKite.
 * When the build terminates, the agent reports status back to BuildKite, which then reports it to GitHub.
 
