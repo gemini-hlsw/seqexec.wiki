@@ -40,3 +40,11 @@ If buildkite-agent gets hung for some reason you can restart it with
 ```
 sudo systemctl restart buildkite-agent
 ```
+
+Images are still not cleaned up in all cases for some reason. If you run out of disk space run
+
+```
+docker image prune -af
+```
+
+It will take a while to run.
